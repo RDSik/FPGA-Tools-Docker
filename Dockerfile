@@ -32,7 +32,8 @@ RUN apt-get update -y && \
     wget \
     ffmpeg \
     libsm6 \
-    libxext6
+    libxext6 \
+    libsmime3-dev
 
 RUN wget https://cdn.gowinsemi.com.cn/Gowin_V1.9.11.03_Education_Linux.tar.gz && \
     mkdir gowin && \
