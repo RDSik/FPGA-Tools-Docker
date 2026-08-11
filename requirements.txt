@@ -1,3 +1,4 @@
+setuptools==81.0.0
 klayout==0.29.12
 pytest==8.3.4
 cocotb==1.9.2
