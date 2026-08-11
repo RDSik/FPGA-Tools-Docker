@@ -20,7 +20,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-FROM ubuntu:latest
+FROM ubuntu:24.04
 
 LABEL maintainer="dmitryryabickov@yandex.ru"
 
