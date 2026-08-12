@@ -41,6 +41,7 @@ RUN wget https://cdn.gowinsemi.com.cn/Gowin_V1.9.11.03_Education_Linux.tar.gz &&
 
 ENV PATH="/gowin/IDE/bin:$PATH"
 ENV LD_PRELOAD="/usr/lib/x86_64-linux-gnu/libfreetype.so.6"
+ENV QT_QPA_PLATFORM=offscreen
 
 # Build Icarus Verilog
 RUN apt-get update -y && \
